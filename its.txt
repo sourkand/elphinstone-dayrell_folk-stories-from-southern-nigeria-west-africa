@@ -1,0 +1,49 @@
+src/epub/text/chapter-10.xhtml:12:				<i>The Woman, the Ape, and the Child</i>
+src/epub/text/chapter-11.xhtml:12:				<i>The Fish and the Leopard’s Wife; or, Why the Fish lives in the Water</i>
+src/epub/text/chapter-12.xhtml:12:				<i>Why the Bat is Ashamed to be seen in the Daytime</i>
+src/epub/text/chapter-12.xhtml:14:			<p>There was once an old mother sheep who had seven lambs, and one day the bat, who was about to make a visit to his father-in-law who lived a long day’s march away, went to the old sheep and asked her to lend him one of her young lambs to carry his load for him. At first the mother sheep refused, but as the young lamb was anxious to travel and see something of the world, and begged to be allowed to go, at last she reluctantly consented. So in the morning at daylight the bat and the lamb set off together, the lamb carrying the bat’s drinking-horn. When they reached half-way, the bat told the lamb to leave the horn underneath a bamboo tree. Directly he arrived at the house, he sent the lamb back to get the horn. When the lamb had gone the bat’s father-in-law brought him food, and the bat ate it all, leaving nothing for the lamb. When the lamb returned, the bat said to him, “Hullo! you have arrived at last I see, but you are too late for food; it is all finished.” He then sent the lamb back to the tree with the horn, and when the lamb returned again it was late, and he went supperless to bed. The next day, just before it was time for<span class="pagenum"><a id="Page_52">[52]</a></span> food, the bat sent the lamb off again for the drinking-horn, and when the food arrived the bat, who was very greedy, ate it all up a second time. This mean behaviour on the part of the bat went on for four days, until at last the lamb became quite thin and weak. The bat decided to return home the next day, and it was all the lamb could do to carry his load. When he got home to his mother the lamb complained bitterly of the treatment he had received from the bat, and was <i>baa-ing</i> all night, complaining of pains in his inside. The old mother sheep, who was very fond of her children, determined to be revenged on the bat for the cruel way he had starved her lamb; she therefore decided to consult the tortoise, who, although very poor, was considered by all people to be the wisest of all animals. When the old sheep had told the whole story to the tortoise, he considered for some time, and then told the sheep that she might leave the matter entirely to him, and he would take ample revenge on the bat for his cruel treatment of her son.</p>
+src/epub/text/chapter-13.xhtml:12:				<i>Why the Worms live Underneath the Ground</i>
+src/epub/text/chapter-14.xhtml:12:				<i>The Elephant and the Tortoise; or, Why the Worms are Blind and Why the Elephant has Small Eyes</i>
+src/epub/text/chapter-15.xhtml:12:				<i>Why a Hawk kills Chickens</i>
+src/epub/text/chapter-16.xhtml:12:				<i>Why the Sun and the Moon live in the Sky</i>
+src/epub/text/chapter-17.xhtml:12:				<i>Why the Flies Bother the Cows</i>
+src/epub/text/chapter-18.xhtml:12:				<i>Why the Cat kills Rats</i>
+src/epub/text/chapter-19.xhtml:12:				<i>The Story of the Lightning and the Thunder</i>
+src/epub/text/chapter-1.xhtml:12:				<i>The Tortoise with a Pretty Daughter</i>
+src/epub/text/chapter-20.xhtml:12:				<i>Why the Bush Cow and the Elephant are bad Friends</i>
+src/epub/text/chapter-21.xhtml:12:				<i>The Cock who caused a Fight between two Towns</i>
+src/epub/text/chapter-22.xhtml:12:				<i>The Affair of the Hippopotamus and the Tortoise; or, Why the Hippopotamus lives in the Water</i>
+src/epub/text/chapter-23.xhtml:12:				<i>Why Dead People are Buried</i>
+src/epub/text/chapter-24.xhtml:12:				<i>Of the Fat Woman who Melted Away</i>
+src/epub/text/chapter-25.xhtml:12:				<i>Concerning the Leopard, the Squirrel, and the Tortoise</i>
+src/epub/text/chapter-26.xhtml:12:				<i>Why the Moon Waxes and Wanes</i>
+src/epub/text/chapter-27.xhtml:12:				<i>The Story of the Leopard, the Tortoise, and the Bush Rat</i>
+src/epub/text/chapter-28.xhtml:12:				<i>The King and the Ju Ju Tree</i>
+src/epub/text/chapter-29.xhtml:12:				<i>How the Tortoise overcame the Elephant and the Hippopotamus</i>
+src/epub/text/chapter-2.xhtml:12:				<i>How a Hunter obtained Money from his Friends the Leopard, Goat, Bush Cat, and Cock, and how he got out of repaying them</i>
+src/epub/text/chapter-2.xhtml:16:			<p>When the appointed day arrived the hunter spread some corn on the ground, and then went away and left the house deserted. Very early in the morning, soon after he had begun to crow, the cock remembered what the hunter had told him, and walked over to the hunter’s house, but found no one there. On looking round, however, he saw some corn on the ground, and, being hungry, he commenced to eat. About this time the bush cat also arrived, and not finding the hunter at home, he, too, looked about, and very soon he espied the cock, who was busy picking up the grains of corn. So the bush cat went up very softly behind and pounced on the cock and killed him at once, and began to eat him. By this time the<span class="pagenum"><a id="Page_8">[8]</a></span> goat had come for his money; but not finding his friend, he walked about until he came upon the bush cat, who was so intent upon his meal off the cock, that he did not notice the goat approaching; and the goat, being in rather a bad temper at not getting his money, at once charged at the bush cat and knocked him over, butting him with his horns. This the bush cat did not like at all, so, as he was not big enough to fight the goat, he picked up the remains of the cock and ran off with it to the bush, and so lost his money, as he did not await the arrival of the hunter. The goat was thus left master of the situation and started bleating, and this noise attracted the attention of the leopard, who was on his way to receive payment from the hunter. As he got nearer the smell of goat became very strong, and being hungry, for he had not eaten anything for some time, he approached the goat very carefully. Not seeing any one about he stalked the goat and got nearer and nearer, until he was within springing distance. The goat, in the meantime, was grazing quietly, quite unsuspicious of any danger, as he was in his friend the hunter’s compound. Now and then he would say <i>Ba!!</i> But most of the time he was busy eating the young grass, and picking up the leaves which had fallen from a tree of which he was very fond. Suddenly the leopard sprang at the goat, and with one crunch at the neck brought him down. The goat was dead almost at once, and the leopard started on his meal.</p>
+src/epub/text/chapter-30.xhtml:12:				<i>Of the Pretty Girl and the Seven Jealous Women</i>
+src/epub/text/chapter-31.xhtml:12:				<i>How the Cannibals drove the People from Insofan Mountain to the Cross River (Ikom)</i>
+src/epub/text/chapter-32.xhtml:12:				<i>The Lucky Fisherman</i>
+src/epub/text/chapter-33.xhtml:12:				<i>The Orphan Boy and the Magic Stone</i>
+src/epub/text/chapter-34.xhtml:12:				<i>The Slave Girl who tried to Kill her Mistress</i>
+src/epub/text/chapter-35.xhtml:12:				<i>The King and the “Nsiat Bird</i>
+src/epub/text/chapter-36.xhtml:12:				<i>Concerning the Fate of Essido and his Evil Companions</i>
+src/epub/text/chapter-37.xhtml:12:				<i>Concerning the Hawk and the Owl</i>
+src/epub/text/chapter-38.xhtml:12:				<i>The Story of the Drummer and the Alligators</i>
+src/epub/text/chapter-39.xhtml:12:				<i>The “Nsasak Bird and the Odudu Bird</i>
+src/epub/text/chapter-3.xhtml:12:				<i>The Woman with Two Skins</i>
+src/epub/text/chapter-40.xhtml:12:				<i>The Election of the King Bird (the black-and-white Fishing Eagle)</i>
+src/epub/text/chapter-4.xhtml:12:				<i>The King’s Magic Drum</i>
+src/epub/text/chapter-5.xhtml:12:				<i>Ituen and the King’s Wife</i>
+src/epub/text/chapter-6.xhtml:12:				<i>Of the Pretty Stranger who Killed the King</i>
+src/epub/text/chapter-7.xhtml:12:				<i>Why the Bat flies by Night</i>
+src/epub/text/chapter-8.xhtml:12:				<i>The Disobedient Daughter who Married a Skull</i>
+src/epub/text/chapter-9.xhtml:12:				<i>The King who Married the Cock’s Daughter</i>
+src/epub/text/colophon.xhtml:12:				<img alt="The Standard Ebooks logo." src="../images/logo.svg" epub:type="se:image.color-depth.black-on-transparent z3998:publisher-logo"/>
+src/epub/text/colophon.xhtml:14:			<p><i epub:type="se:name.publication.book">Folk Stories from Southern Nigeria, West Africa</i><br/>
+src/epub/text/colophon.xhtml:28:			<i epub:type="se:name.visual-art.painting">PAINTING</i>,<br/>
+src/epub/text/endnotes.xhtml:13:					<p>See the Platonic dialogue, Minos, 315⁠–⁠6, and Athamas in Roscher’s <i>Lexikon</i>. <a href="endnotes.xhtml#noteref-1" epub:type="backlink">↩</a></p>
+src/epub/text/imprint.xhtml:12:				<img alt="The Standard Ebooks logo." src="../images/logo.svg" epub:type="se:image.color-depth.black-on-transparent z3998:publisher-logo"/>
+src/epub/text/titlepage.xhtml:12:			<img alt="" src="../images/titlepage.svg" epub:type="se:image.color-depth.black-on-transparent"/>
+src/epub/text/uncopyright.xhtml:20:			<p>Copyright pages exist to tell you that you <em>can’t</em> do something. Unlike them, this Uncopyright page exists to tell you that the writing and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. The United States public domain represents our collective cultural heritage, and items in it are free for anyone in the United States to do almost anything at all with, without having to get permission.</p>
